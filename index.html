@@ -73,25 +73,25 @@ header{height:76px;min-height:76px}
 }
 
 .product-guide-btn{white-space:nowrap;font-weight:750}.goods .product-guide-btn{grid-column:1/-1;width:100%;font-size:16px;padding:8px 3px;margin-bottom:2px;background:#e7f3ed;color:#176654}.product-dialog{width:min(850px,94vw);max-height:90vh}.product-dialog .dialog-top h2{font-size:28px}.product-intro{font-size:19px!important;margin:0 0 14px!important}.product-list{display:grid;gap:10px}.product-list>div{display:flex;align-items:center;gap:16px;border:1px solid #dce6e8;border-radius:12px;background:#f6faf8;padding:12px 16px}.product-emoji{font-size:38px;width:54px;text-align:center;flex:none}.product-list h3{font-size:22px;margin:0 0 2px}.product-list p{font-size:19px;line-height:1.5;margin:0}.mission-actions{flex-wrap:wrap}.landkeys{word-break:keep-all}.stat-row small{line-height:1.5}.compare-table .row-note{line-height:1.4}.product-dialog .secondary{font-size:18px}
+
+/* Revised mission and lesson order */
+.revised-rules{grid-template-columns:1fr;gap:10px}.revised-rules .mission-rule{min-height:0!important;padding:14px 20px}.revised-rules .mission-rule p{font-size:22px;line-height:1.45}.revised-rules .mission-rule h3{font-size:23px;color:#176654;margin-bottom:5px}.revised-rules .mission-rule p+p{margin-top:6px}.revised-rules .goal strong{font-size:25px}.revised-rules .revised-price{font-weight:800;color:#175b4c;background:#e3f0e9;border-radius:8px;padding:8px 12px}.mission-inner .mission-intro{margin-bottom:10px}.mission-inner .mission-actions{justify-content:space-between}.mission-inner .mission-actions .secondary{font-size:18px}.view-tab-title{word-break:keep-all}.view-tab[data-stage="mission"]{gap:7px;padding-left:10px;padding-right:10px}
+@media(min-width:701px) and (max-height:700px){.revised-rules{gap:8px}.revised-rules .mission-rule{padding:9px 15px}.revised-rules .mission-rule p{font-size:21px;line-height:1.4}.revised-rules .mission-rule h3{font-size:21px;margin-bottom:3px}.revised-rules .revised-price{padding:5px 9px}.mission-inner .mission-actions{margin-top:7px;padding-top:7px}}
 </style>
 </head>
 <body>
 <header><div class="header-inner"><div class="brand"><div class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><circle cx="17" cy="17" r="12" stroke="#c6eee5" stroke-width="2"/><ellipse cx="17" cy="17" rx="5" ry="12" stroke="#c6eee5" stroke-width="1.5"/><path d="M5 17h24M8 10h18M8 24h18" stroke="#c6eee5" stroke-width="1.3"/><path d="m26 26 9 9" stroke="white" stroke-width="4" stroke-linecap="round"/></svg></div><div><p class="eyebrow">UOI5 변화하는 시장, 연결되는 세계</p><h1>LOI3 나라 간 무역과 상호 의존 관계</h1></div></div><div class="header-actions"><span class="header-note">나라들은 왜 서로 무역을 할까?</span><button type="button" class="fullscreen-btn" id="fullscreenBtn" aria-pressed="false" title="전체 화면으로 보기"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="fullscreenLabel">전체 화면</span></button></div></div></header>
 <main class="shell">
-<div class="learning-flow"><div class="view-tabs" id="viewTabs" role="tablist" aria-label="탐구 순서"><button type="button" id="missionTab" class="view-tab" role="tab" aria-selected="true" aria-controls="missionView" tabindex="0" data-stage="mission"><span class="step-number" aria-hidden="true">1</span><span class="view-tab-title">미션 확인</span></button><button type="button" id="soloTab" class="view-tab" role="tab" aria-selected="false" aria-controls="learningPanel" tabindex="-1" data-stage="solo" data-view="solo"><span class="step-number" aria-hidden="true">2</span><span class="view-tab-title">내 나라 탐구</span></button><button type="button" id="compareTab" class="view-tab" role="tab" aria-selected="false" aria-controls="learningPanel" tabindex="-1" data-stage="compare" data-view="compare"><span class="step-number" aria-hidden="true">3</span><span class="view-tab-title">나라 비교</span></button><button type="button" id="costBtn" class="view-tab" role="tab" aria-selected="false" aria-controls="learningPanel" tabindex="-1" data-stage="cost" aria-expanded="false"><span class="step-number" aria-hidden="true">4</span><span class="view-tab-title">생산 비용 확인</span></button><button type="button" id="reflectionTab" class="view-tab" role="tab" aria-selected="false" aria-controls="reflectionView" tabindex="-1" data-stage="reflection"><span class="step-number" aria-hidden="true">5</span><span class="view-tab-title">생각 나누기</span></button></div></div>
-<section id="missionView" class="stage-view mission-view" role="tabpanel" aria-labelledby="missionTab">
+<div class="learning-flow"><div class="view-tabs" id="viewTabs" role="tablist" aria-label="탐구 순서"><button type="button" id="soloTab" class="view-tab" role="tab" aria-selected="true" aria-controls="learningPanel" tabindex="0" data-stage="solo" data-view="solo"><span class="step-number" aria-hidden="true">1</span><span class="view-tab-title">우리 나라 탐구</span></button><button type="button" id="compareTab" class="view-tab" role="tab" aria-selected="false" aria-controls="learningPanel" tabindex="-1" data-stage="compare" data-view="compare"><span class="step-number" aria-hidden="true">2</span><span class="view-tab-title">다른 나라 비교</span></button><button type="button" id="costBtn" class="view-tab" role="tab" aria-selected="false" aria-controls="learningPanel" tabindex="-1" data-stage="cost" aria-expanded="false"><span class="step-number" aria-hidden="true">3</span><span class="view-tab-title">생산비용 확인</span></button><button type="button" id="missionTab" class="view-tab" role="tab" aria-selected="false" aria-controls="missionView" tabindex="-1" data-stage="mission"><span class="step-number" aria-hidden="true">4</span><span class="view-tab-title">경제 활동 미션 확인</span></button><button type="button" id="reflectionTab" class="view-tab" role="tab" aria-selected="false" aria-controls="reflectionView" tabindex="-1" data-stage="reflection"><span class="step-number" aria-hidden="true">5</span><span class="view-tab-title">생각 나누기</span></button></div></div>
+<section id="missionView" class="stage-view mission-view hidden" role="tabpanel" aria-labelledby="missionTab">
   <div class="mission-inner">
-    <div class="mission-intro">
-      <div><p class="mission-kicker">오늘의 무역 활동</p><h2>20코인으로 다섯 품목을 마련해 봅시다!</h2><p>나의 생산 계획을 세우고, 친구들과 무역해요.</p></div>
-      <span class="mission-badge">다섯 품목 · 각각 1개</span>
+    <div class="mission-intro"><div><h2>◆ 나라별 경제 활동 미션 ◆</h2></div></div>
+    <div class="mission-rules revised-rules">
+      <article class="mission-rule goal"><p>시작 자금은 <strong>20코인</strong>입니다. 다섯 품목을 <strong>1개씩</strong> 마련합니다.</p><div class="mission-items" aria-label="마련할 다섯 품목"><span class="mission-item">🌾 쌀</span><span class="mission-item">🧶 양모</span><span class="mission-item">💻 전자제품</span><span class="mission-item">⛰️ 철광석</span><span class="mission-item">🐟 생선</span></div></article>
+      <article class="mission-rule production"><h3>물건 생산</h3><p>생산 비용(코인)을 바구니에 내고 물건 카드를 가져갑니다.</p><p>수입 제안을 받으면, 언제든지 생산 비용을 내고 물건 카드를 가져갑니다.</p></article>
+      <article class="mission-rule exchange"><h3>물건 무역</h3><p><strong>1번 학생부터 돌아가며</strong> 물건을 수입합니다. 코인과 물건 카드를 교환합니다.</p><p class="revised-price">물건의 가격 = 물건을 만든 나라의 생산 비용 + 2코인</p></article>
     </div>
-    <div class="mission-rules">
-      <article class="mission-rule goal"><h3><span aria-hidden="true">1</span>우리의 목표</h3><p>시작 자금은 <strong>20코인</strong>입니다.<br>다섯 품목을 <strong>1개씩</strong> 마련합니다.</p><div class="mission-items" aria-label="마련할 다섯 품목"><span class="mission-item">🌾 쌀</span><span class="mission-item">🧶 양모</span><span class="mission-item">💻 전자제품</span><span class="mission-item">⛰️ 철광석</span><span class="mission-item">🐟 생선</span></div></article>
-      <article class="mission-rule production"><h3><span aria-hidden="true">2</span>물건을 생산할 때</h3><p>물건 1개마다 생산 비용을 <strong>바구니에</strong> 냅니다.<br><strong>팔 물건도</strong> 같이 생산 비용을 지출합니다.</p></article>
-      <article class="mission-rule price"><h3><span aria-hidden="true">3</span>물건을 수입할 때</h3><p>수입 가격 =<br>물건을 만든 나라의 생산 비용 + 2코인</p></article>
-      <article class="mission-rule exchange"><h3><span aria-hidden="true">4</span>친구들과 거래할 때</h3><p><strong>코인과 물건 카드</strong>를 교환합니다.<br>판매하고 번 금액은 <strong>다시 쓸 수</strong> 있습니다.</p></article>
-    </div>
-    <div class="mission-actions"><button type="button" class="secondary product-guide-btn" data-product-guide>다섯 품목 알아보기</button><p>생산과 수입에 필요한 코인은 학습지에 직접 계산해 봅시다.</p><button type="button" class="primary" id="startInquiry">내 나라 탐구 시작</button></div>
+    <div class="mission-actions"><button type="button" class="secondary product-guide-btn" data-product-guide>다섯 품목 알아보기</button><button type="button" class="secondary" id="backToCost">생산비용 다시 확인</button></div>
   </div>
 </section>
   <section id="learningPanel" role="tabpanel" aria-labelledby="soloTab">
@@ -228,8 +228,8 @@ function initialiseControls(){
  $('countryChecks').innerHTML=countries.map(c=>`<label class="country-check" for="check${c.id}"><input type="checkbox" id="check${c.id}" value="${c.id}" name="compareCountries">${flag(c)}<span>${c.name}</span></label>`).join('');
 }
 
-let stage='mission';
-const stageIds={mission:'missionTab',solo:'soloTab',compare:'compareTab',cost:'costBtn',reflection:'reflectionTab'};
+let stage='solo';
+const stageIds={solo:'soloTab',compare:'compareTab',cost:'costBtn',mission:'missionTab',reflection:'reflectionTab'};
 const stageOrder=Object.keys(stageIds);
 function displayStage(next){
  stage=next;
@@ -249,7 +249,7 @@ function switchStage(next){
  else if(next==='cost')showCost();
  else{
   displayStage(next);
-  $('live').textContent=next==='mission'?'오늘의 무역 미션과 네 가지 규칙을 확인합니다.':'패들렛에서 무역의 좋은 점을 적고 분류합니다.';
+  $('live').textContent=next==='mission'?'나라별 경제 활동 미션을 확인합니다.':'패들렛에서 무역의 좋은 점을 적고 분류합니다.';
  }
 }
 
@@ -332,7 +332,7 @@ $('viewTabs').addEventListener('keydown',e=>{
  const next=e.key==='Home'?stageOrder[0]:e.key==='End'?stageOrder.at(-1):stageOrder[(i+(e.key==='ArrowRight'?1:-1)+stageOrder.length)%stageOrder.length];
  switchStage(next);$(stageIds[next]).focus();
 });
-$('startInquiry').addEventListener('click',()=>{switchStage('solo');$('soloCountry').focus();});
+$('backToCost').addEventListener('click',()=>{switchStage('cost');$('costBtn').focus();});
 $('compareSwitch').addEventListener('click',e=>{
  const b=e.target.closest('[data-compare]');if(!b)return;
  compareMode=b.dataset.compare;
@@ -376,7 +376,7 @@ $('closeProduct').addEventListener('click',()=>$('productDialog').close());
 $('productDialog').addEventListener('close',()=>productTrigger?.focus());
 initialiseControls();
 render();
-switchStage('mission');
+switchStage('solo');
 </script>
 
 </body>
